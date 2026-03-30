@@ -1,0 +1,1 @@
+export type Action = 'ADD' | 'REMOVE' | 'RESET';
